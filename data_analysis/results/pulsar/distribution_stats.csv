@@ -1,0 +1,9 @@
+Feature,Skewness,Kurtosis,Recommendation
+mean_profile,-1.3750723905207274,2.971208315273003,Linear/Angle
+std_profile,0.1266304634037909,1.6887642070667885,Linear/Angle
+excess_kurtosis_profile,3.638104728172574,14.635317450881356,Arctan/Tanh (Saturation)
+skewness_profile,5.18085919877481,30.157716883205552,Arctan/Tanh (Saturation)
+mean_dmsnr,3.6829934238565105,14.060456921288168,Arctan/Tanh (Saturation)
+std_dmsnr,1.8940953724223928,2.8248728328764363,Arctan/Tanh (Saturation)
+excess_kurtosis_dmsnr,0.4414638629012628,1.525447821978264,Linear/Angle
+skewness_dmsnr,2.734284379273907,13.490008339244536,Arctan/Tanh (Saturation)
